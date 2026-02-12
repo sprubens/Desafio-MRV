@@ -1,0 +1,40 @@
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 2 accepted
+Lead 2 for Alice Smith accepted. Final price: 200.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 1 accepted
+Lead 1 for John Doe accepted. Final price: 540.0
+
+To: vendas@test.com
+Subject: Lead 4 accepted
+Lead 4 for José Brown accepted. Final price: 4500.0
+
